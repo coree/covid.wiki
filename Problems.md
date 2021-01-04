@@ -22,7 +22,7 @@ With a final paragraph for problems in general.
 **QUICK-FIX**: I downloaded the `vocab/` from Lenz `OGER+BioBERT-inference` project on `srv/scratch1` which is located at: `/srv/scratch1/furrer/OGER+BioBERT-inference/oger`
 
 ### B: Data housekeeping throws errors
-*PROBLEM*: The first time you run the data housekeeping it will throw errors.
+*PROBLEM*: The first time you run the data housekeeping it will throw errors.  
 **QUICK-FIX**: Run it twice.
 
 
