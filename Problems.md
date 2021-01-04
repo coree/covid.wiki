@@ -41,3 +41,4 @@ With a final paragraph for problems in general.
 ## General
 ### Colliding python versions
 *PROBLEM*: The covid project requires python 3.8 but BioBert runs with TensorFlow 1.15 which is only available in python 3.7.  
+**FIX**: ???
