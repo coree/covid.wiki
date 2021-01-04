@@ -16,7 +16,24 @@ With a final paragraph for problems in general.
 
 
 ## 2: Running OGER
+
+### A: Missing `./oger/vocab/` folder
+*PROBLEM*: The vocab folder in `./oger/` is missing.   
+**QUICK-FIX**: I downloaded the `vocab/` from Lenz `OGER+BioBERT-inference` project on `srv/scratch1` which is located at: `/srv/scratch1/furrer/OGER+BioBERT-inference/oger`
+
+### B: Data housekeeping throws errors
+*PROBLEM*: The first time you run the data housekeeping it will throw errors.
+**QUICK-FIX**: Run it twice.
+
+
 ## 3: Running BIOBERT
+
+### A: Missing `./biobert/modeling.py` and `./biobert/tokenization.py` files.
+**QUICK-FIX**: I downloaded the `./biobert/modeling.py` and `./biobert/tokenization.py` files from Lenz `OGER+BioBERT-inference` project on `srv/scratch1` which is located at: `/srv/scratch1/furrer/OGER+BioBERT-inference/biobert`
+
+### B: TensorFlow dependency is not mentioned in the Pipfile.
+**FIX**: Install TensorFlow 1.X (recommended 1.15.0). 
+
 ## 4: 
 ## 5: 
 ## 6: 
