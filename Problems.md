@@ -15,8 +15,8 @@ With a final paragraph for problems in general.
 **FIX**: [Nico's instruction] place the pmcids.txt file from the last run's data/ids into the current data/ids and rename it to old_pmcids.txt. Place the new .ods into the new data/ids, too
 
 
-## 2: 
-## 3: 
+## 2: Running OGER
+## 3: Running BIOBERT
 ## 4: 
 ## 5: 
 ## 6: 
