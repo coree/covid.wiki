@@ -34,11 +34,20 @@ With a final paragraph for problems in general.
 ### B: TensorFlow dependency is not mentioned in the Pipfile.
 **FIX**: Install TensorFlow 1.X (recommended 1.15.0). 
 
+### C: Keras dependency is not mentioned in the Pipfile.
+**FIX**: Install Keras 2.3.1. 
+
+### D: Missing `biobert/common` folder.
+**QUICK-FIX**: I downloaded the `./biobert/common` folder from Lenz `OGER+BioBERT-inference` project on `srv/scratch1` which is located at: `/srv/scratch1/furrer/OGER+BioBERT-inference/biobert/common`
+
+### E: Missing `./data/oger_pmc/CHEBI.conll` file
+**FIX**: ???
+
 ## 4: 
 ## 5: 
 ## 6: 
 
 ## General
 ### Colliding python versions
-*PROBLEM*: The covid project requires python 3.8 but BioBert runs with TensorFlow 1.15 which is only available in python 3.7.  
-**FIX**: ???
+*PROBLEM*: The covid project requires python 3.8 but BioBert runs with TensorFlow 1.15 which is only available in python 3.7.    
+**QUICK-FIX**: Use python 3.7
