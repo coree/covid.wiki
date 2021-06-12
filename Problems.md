@@ -50,8 +50,11 @@ With a final paragraph for problems in general.
 ## 4: 
 
 ## 5: MERGING
-### A: Wrong OGER path in `oger/oger-settings-all.ini` file
-**FIX**: Set the path of in line 4 of the `oger/oger-settings-all.ini` file to `colic = [DIRECTORY OF THE COVID REPRO]`
+### A: Wrong OGER path in OGER settings 
+**FIX**: 
+ 1. Set the path in the `oger/oger-settings-all.ini` file to `colic = [DIRECTORY OF THE COVID REPRO]`
+ 2. Set the path in the `oger-settings-pubannotation.ini` file to `colic = [DIRECTORY OF THE COVID REPRO]`
+ 3. Set the path in the `oger-postfilter-all.ini` file to `colic = [DIRECTORY OF THE COVID REPRO]`
 
 ## 6: 
 
