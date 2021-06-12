@@ -43,8 +43,16 @@ With a final paragraph for problems in general.
 ### E: Missing `./data/oger_pmc/CHEBI.conll` file
 **FIX**: ???
 
+
+### F: Run it on a GPU.
+**QUICK-FIX**: Install use miniconda and install `conda install --name ogerbb -c anaconda tensorflow-gpu=1.15.0`
+
 ## 4: 
-## 5: 
+
+## 5: MERGING
+### A: Wrong OGER path in `oger/oger-settings-all.ini` file
+**FIX**: Set the path of in line 4 of the `oger/oger-settings-all.ini` file to `colic = [DIRECTORY OF THE COVID REPRO]`
+
 ## 6: 
 
 ## General
